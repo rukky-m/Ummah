@@ -1,6 +1,8 @@
 import logging
 from PIL import Image
 
+import utils.transport
+import utils.session
 def remove_background(input_path, output_path):
     print(f"Processing {input_path}...")
     try:
